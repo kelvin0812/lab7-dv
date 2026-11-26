@@ -1,0 +1,5 @@
+streamlit>=1.40
+geopandas>=0.14
+pyogrio>=0.7
+matplotlib>=3.7
+numpy
